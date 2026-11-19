@@ -81,4 +81,4 @@ Reemplace `src/renderer/index.html` conservando las etiquetas `<script>` locales
 
 ## Licencia
 
-Software propietario — ver [LICENSE](LICENSE).
+Software libre
