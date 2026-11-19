@@ -38,27 +38,6 @@ projecthub-portable/
 ├── COMPILAR.bat                 # Atajo para compilar en Windows
 ├── LICENSE
 └── package.json
-```
-Desarrollo
-Requisitos: Node.js 18+.
-```bash
-npm ci            # instala dependencias (versiones fijas por package-lock.json)
-npm start         # copia las librerías y abre la app en modo desarrollo
-npm test          # prueba de humo (en Linux: xvfb-run -a npm test)
-npm run dist      # genera dist/ProjectHub_<versión>_portable.exe
-```
-En Windows también puede hacer doble clic en `COMPILAR.bat`.
-Publicar una versión
-Actualice `version` en `package.json` y añada la entrada en `CHANGELOG.md`.
-Confirme y suba los cambios a `main`.
-Cree y suba la etiqueta:
-```bash
-   git tag v2.0.1
-   git push origin v2.0.1
-   ```
-GitHub Actions ejecuta la prueba, compila el `.exe` en Windows y lo adjunta a una Release automáticamente.
-Más detalles en docs/COMPILAR.md.
-Actualizar la aplicación (nuevo HTML)
-Reemplace `src/renderer/index.html` conservando las etiquetas `<script>` locales; guía paso a paso en docs/ACTUALIZAR_APP.md.
+
 Licencia
 Software libre
