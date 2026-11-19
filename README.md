@@ -61,4 +61,4 @@ Más detalles en docs/COMPILAR.md.
 Actualizar la aplicación (nuevo HTML)
 Reemplace `src/renderer/index.html` conservando las etiquetas `<script>` locales; guía paso a paso en docs/ACTUALIZAR_APP.md.
 Licencia
-Software propietario — ver LICENSE.
+Software libre
