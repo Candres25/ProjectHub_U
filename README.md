@@ -31,9 +31,11 @@ Si SmartScreen advierte (el archivo no está firmado): «Más información → E
 
 #### 2. Trabajar con proyectos
 1. Abra **Gestión de Proyectos** y pulse **📂 Seleccionar carpeta**: elija la carpeta de Windows donde guardará sus proyectos.
-2. **💾 Guardar como…**: escriba un nombre en el cuadro que aparece; el proyecto se guarda como archivo `.json` en esa carpeta.
-3. **Abrir**: pulse el botón en la lista. El proyecto abierto queda marcado como **ACTUAL** y se **autoguarda** con cada cambio.
-4. **✨ Nuevo proyecto** parte de la plantilla; **🗑** elimina el archivo (pide confirmación); **🔄 Actualizar** recarga la lista.
+   <img width="1897" height="905" alt="image" src="https://github.com/user-attachments/assets/645f37c5-4d2d-479f-bbe9-2b76ec186a78" />
+
+3. **💾 Guardar como…**: escriba un nombre en el cuadro que aparece; el proyecto se guarda como archivo `.json` en esa carpeta.
+4. **Abrir**: pulse el botón en la lista. El proyecto abierto queda marcado como **ACTUAL** y se **autoguarda** con cada cambio.
+5. **✨ Nuevo proyecto** parte de la plantilla; **🗑** elimina el archivo (pide confirmación); **🔄 Actualizar** recarga la lista.
 
 > Haga copias de seguridad de la carpeta de proyectos y de `ProjectHub_Datos`.
 
