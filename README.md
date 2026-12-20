@@ -41,11 +41,22 @@ Si SmartScreen advierte (el archivo no está firmado): «Más información → E
 
 #### 3. Flujo de trabajo recomendado
 1. **Configuración:** defina moneda y formato de fecha; cargue los festivos (**🇨🇴 Festivos Colombia** o agréguelos a mano) y pulse **Guardar configuración**.
-2. **Ficha e Hitos:** complete los datos del proyecto, el equipo y los hitos contractuales.
-3. **EDT / WBS · CPM:** cree las actividades (**+ Nueva Actividad**) con duración, padre y dependencias; pulse **🔄 Recalcular** y revise la ruta crítica, el Gantt y el **🕸️ Diagrama de Red**.
-4. **Control de Costos y Curva S:** registre las partidas (**+ Nueva Partida**) y los datos mensuales (**Editar datos mensuales**) para obtener los indicadores EVM.
-5. **Seguimiento periódico:** mueva las tarjetas del **Kanban**, actualice el avance y consulte el **Dashboard**.
-6. **Gestión:** registre **Riesgos**, **Cambios (OC)** y **Entregables**; el **Log** conserva el historial.
+   <img width="1892" height="906" alt="image" src="https://github.com/user-attachments/assets/c8444675-178e-4ade-b860-87d9dbd93e9c" />
+
+3. **Ficha e Hitos:** complete los datos del proyecto, el equipo y los hitos contractuales.
+<img width="1891" height="897" alt="image" src="https://github.com/user-attachments/assets/10f2cdd4-cd35-46c3-bf32-c73e4ef03773" />
+
+5. **EDT / WBS · CPM:** cree las actividades (**+ Nueva Actividad**) con duración, padre y dependencias; pulse **🔄 Recalcular** y revise la ruta crítica, el Gantt y el **🕸️ Diagrama de Red**.
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/98dd4383-8061-48ec-9b06-59f8bc528f4e" />
+   
+7. **Control de Costos y Curva S:** registre las partidas (**+ Nueva Partida**) y los datos mensuales (**Editar datos mensuales**) para obtener los indicadores EVM.
+<img width="1901" height="896" alt="image" src="https://github.com/user-attachments/assets/acd1b4d0-2adb-48f5-9742-6f05486cf86e" />
+
+9. **Seguimiento periódico:** mueva las tarjetas del **Kanban**, actualice el avance y consulte el **Dashboard**.
+<img width="1877" height="900" alt="image" src="https://github.com/user-attachments/assets/36a2644f-9aa2-4fd6-b41a-0531db2e7989" />
+    
+11. **Gestión:** registre **Riesgos**, **Cambios (OC)** y **Entregables**; el **Log** conserva el historial.
+<img width="1895" height="907" alt="image" src="https://github.com/user-attachments/assets/9722741f-07b6-4836-9293-912dc84179bb" />
 
 #### 4. Exportar, importar y respaldar
 | Acción | Dónde |
