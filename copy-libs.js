@@ -9,12 +9,11 @@ const dest = path.join(root, 'src', 'renderer', 'lib');
 const libs = [
   ['chart.js/dist/chart.umd.js', 'chart.umd.min.js'],
   ['chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js', 'chartjs-plugin-annotation.min.js'],
-  ['html2canvas/dist/html2canvas.min.js', 'html2canvas.min.js'],
   ['jspdf/dist/jspdf.umd.min.js', 'jspdf.umd.min.js'],
   ['xlsx/dist/xlsx.full.min.js', 'xlsx.full.min.js'],
-  ['exceljs/dist/exceljs.min.js', 'exceljs.min.js']
 ];
 
+fs.rmSync(dest, { recursive: true, force: true }); // evita restos de versiones anteriores
 fs.mkdirSync(dest, { recursive: true });
 for (const [from, to] of libs) {
   const src = path.join(root, 'node_modules', from);

@@ -45,6 +45,11 @@
       }
     };
   }
+
+  // Electron no soporta window.prompt(): se reemplaza por un diálogo propio.
+  if (window.nativeDialog) {
+    window.prompt = function (message, def) { return window.nativeDialog.prompt(message, def); };
+  }
   let busy = false;
   window.showDirectoryPicker = async function () {
     if (busy) throw err('AbortError', 'Selector ya activo');

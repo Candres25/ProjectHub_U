@@ -58,6 +58,33 @@ ipcMain.handle('fs:remove', async (e, dir, name) => {
   catch (x) { return { ok: false, error: x.message }; }
 });
 
+// ---- Diálogo de texto (reemplazo de window.prompt, que Electron no soporta) ----
+let promptOpen = false;
+ipcMain.on('dlg:prompt', (event, message, def) => {
+  if (promptOpen) { event.returnValue = null; return; }
+  promptOpen = true;
+  let done = false;
+  const finish = (value) => {
+    if (done) return;
+    done = true; promptOpen = false;
+    ipcMain.removeListener('dlg:prompt-result', onResult);
+    event.returnValue = value;
+    if (!dlg.isDestroyed()) dlg.destroy();
+    if (win && !win.isDestroyed()) win.focus();
+  };
+  const onResult = (e, value) => { if (e.sender === dlg.webContents) finish(value); };
+  const dlg = new BrowserWindow({
+    parent: win, modal: true, width: 480, height: 210, resizable: false,
+    minimizable: false, maximizable: false, autoHideMenuBar: true, title: 'ProjectHub',
+    webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true,
+      preload: path.join(__dirname, '..', 'preload', 'prompt-preload.js') }
+  });
+  dlg.removeMenu();
+  ipcMain.on('dlg:prompt-result', onResult);
+  dlg.on('closed', () => finish(null));
+  dlg.loadFile(path.join(__dirname, '..', 'renderer', 'prompt.html'), { query: { m: message, d: def } });
+});
+
 let win;
 function createWindow() {
   win = new BrowserWindow({
