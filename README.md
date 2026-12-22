@@ -147,3 +147,6 @@ Cada tarea importada lleva en sus notas una marca `— ProjectHub · CÓDIGO · 
 - La importación es de ProjectHub hacia Super Productivity; los cambios hechos en Super Productivity no vuelven a ProjectHub.
 - Las actividades borradas en ProjectHub no se eliminan de Super Productivity.
 - Super Productivity admite un solo nivel de subtareas.
+
+
+GPL-3.0 (GNU General Public License v3)
