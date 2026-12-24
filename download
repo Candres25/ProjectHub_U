@@ -1,0 +1,5 @@
+node_modules/
+dist/
+ProjectHub_V1.0_Windows_Portable.zip
+*.log
+.DS_Store
