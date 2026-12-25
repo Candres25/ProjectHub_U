@@ -1,4 +1,4 @@
-# ProjectHub V1.0
+# ProjectHub Ultimate V1.0
 
 Aplicación de escritorio portátil para planificar, controlar y documentar proyectos. ProjectHub reúne la ficha del proyecto, programación, costos, valor ganado, riesgos, cambios, entregables y notas en una sola interfaz. Esta distribución para Windows se ejecuta desde una carpeta extraída: no instala componentes ni requiere permisos de administrador.
 
